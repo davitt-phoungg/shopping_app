@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1070205360099",
+    "project_id": "flutter-course-f7686",
+    "storage_bucket": "flutter-course-f7686.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070205360099:android:a6cf704758984167ba32d6",
+        "android_client_info": {
+          "package_name": "com.example.shop_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBl4VWGs_J9oMV0dCT2OdE0DyRgqHm_51E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
